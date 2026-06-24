@@ -42,11 +42,11 @@
 
 ### M1 — 切换内核（无 UI）
 
-- [ ] Profile YAML schema 定稿 + 校验器
-- [ ] `switch_to_api(profile, model)` 实现
-- [ ] `switch_to_official(model)` 实现
-- [ ] 备份 / 回滚 CLI
-- [ ] 单元测试：toml 读写、字段映射
+- [x] Profile YAML schema 定稿 + 校验器
+- [x] `switch_to_api(profile, model)` 实现
+- [x] `switch_to_official(model)` 实现
+- [x] 备份 / 回滚 CLI
+- [x] 单元测试：toml 读写、字段映射
 
 ### M2 — Launcher + 注入
 

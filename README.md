@@ -59,9 +59,14 @@ codex-provider-switch/
 **路线 B（不做 MVP）**：本地智能代理按模型分流；合规与反代风险更高。
 
 ```bash
-make build              # cargo build --workspace
+make build
 make check              # fmt + clippy + test
-make governance         # 可选：体量/L3 抽查（无 pre-commit hook）
+
+# M1 CLI（切换内核，无 UI）
+cargo run -p cps-launcher -- profiles-validate
+cargo run -p cps-launcher -- switch ollama-cloud glm-5.2
+cargo run -p cps-launcher -- official gpt-5.5
+cargo run -p cps-launcher -- backup list
 cargo run -p cps-launcher -- doctor
 ```
 

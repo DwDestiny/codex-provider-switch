@@ -13,6 +13,8 @@ pub struct ProfileFile {
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct ApiProfile {
+    #[serde(default = "default_kind")]
+    pub kind: ProfileKind,
     pub id: String,
     #[serde(rename = "displayName")]
     pub display_name: String,
@@ -28,6 +30,17 @@ pub struct ApiProfile {
 pub struct ProfileModel {
     pub id: String,
     pub label: String,
+}
+
+#[derive(Debug, Clone, Copy, Serialize, Deserialize, PartialEq, Eq, Default)]
+#[serde(rename_all = "lowercase")]
+pub enum ProfileKind {
+    #[default]
+    Api,
+}
+
+fn default_kind() -> ProfileKind {
+    ProfileKind::Api
 }
 
 #[derive(Debug, Clone, Copy, Serialize, Deserialize, PartialEq, Eq)]

@@ -5,4 +5,4 @@
 
 mod store;
 
-pub use store::{backup_config, list_backups};
+pub use store::{backup_config, list_backups, restore_backup};

@@ -17,3 +17,13 @@ pub fn app_data_dir() -> PathBuf {
 pub fn bridge_port() -> u16 {
     BRIDGE_PORT
 }
+
+pub fn codex_config_path() -> PathBuf {
+    directories::UserDirs::new()
+        .map(|u| u.home_dir().to_path_buf().join(".codex/config.toml"))
+        .unwrap_or_else(|| PathBuf::from(".codex/config.toml"))
+}
+
+pub fn profiles_path() -> PathBuf {
+    app_data_dir().join("profiles.yaml")
+}

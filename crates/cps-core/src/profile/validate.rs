@@ -42,9 +42,11 @@ mod tests {
     use crate::profile::schema::{ApiProfile, ProfileModel, Protocol};
 
     fn sample() -> ProfileFile {
+        use crate::profile::ProfileKind;
         ProfileFile {
             version: 1,
             profiles: vec![ApiProfile {
+                kind: ProfileKind::Api,
                 id: "p1".into(),
                 display_name: "P1".into(),
                 base_url: "https://example.com/v1".into(),

@@ -23,4 +23,38 @@ pub enum Commands {
         #[arg(long, default_value = "~/.codex-provider-switch/profiles.yaml")]
         path: String,
     },
+    /// Switch to an api profile model
+    Switch {
+        profile_id: String,
+        model_id: String,
+        #[arg(long)]
+        config: Option<String>,
+        #[arg(long, default_value = "~/.codex-provider-switch/profiles.yaml")]
+        profiles: String,
+    },
+    /// Switch back to official ChatGPT model
+    Official {
+        model_id: String,
+        #[arg(long)]
+        config: Option<String>,
+        #[arg(long, default_value = "~/.codex-provider-switch/profiles.yaml")]
+        profiles: String,
+    },
+    /// Backup management
+    Backup {
+        #[command(subcommand)]
+        command: BackupCommands,
+    },
+}
+
+#[derive(Subcommand)]
+pub enum BackupCommands {
+    /// List backup timestamps
+    List,
+    /// Restore config.toml from a backup stamp
+    Restore {
+        stamp: String,
+        #[arg(long)]
+        config: Option<String>,
+    },
 }
