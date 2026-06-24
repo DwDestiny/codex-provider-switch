@@ -7,6 +7,8 @@ use std::path::PathBuf;
 
 pub const APP_DIR_NAME: &str = "codex-provider-switch";
 pub const BRIDGE_PORT: u16 = 57331;
+pub const GUARD_PORT: u16 = 57330;
+pub const DEFAULT_CDP_PORT: u16 = 9229;
 
 pub fn app_data_dir() -> PathBuf {
     directories::UserDirs::new()
@@ -26,4 +28,12 @@ pub fn codex_config_path() -> PathBuf {
 
 pub fn profiles_path() -> PathBuf {
     app_data_dir().join("profiles.yaml")
+}
+
+pub fn codex_app_path() -> PathBuf {
+    PathBuf::from("/Applications/Codex.app")
+}
+
+pub fn codex_app_binary() -> PathBuf {
+    codex_app_path().join("Contents/MacOS/Codex")
 }

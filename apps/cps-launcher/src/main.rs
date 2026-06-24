@@ -5,6 +5,8 @@
 
 mod cli;
 mod commands;
+mod doctor;
+mod injector_bundle;
 
 use anyhow::Result;
 use clap::Parser;

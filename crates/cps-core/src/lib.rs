@@ -13,4 +13,7 @@ pub mod state;
 pub mod switcher;
 
 pub use error::CpsError;
-pub use paths::{app_data_dir, bridge_port, codex_config_path, profiles_path, APP_DIR_NAME, BRIDGE_PORT};
+pub use paths::{
+    app_data_dir, bridge_port, codex_app_binary, codex_app_path, codex_config_path, profiles_path,
+    APP_DIR_NAME, BRIDGE_PORT, DEFAULT_CDP_PORT, GUARD_PORT,
+};

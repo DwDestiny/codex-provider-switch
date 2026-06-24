@@ -10,6 +10,7 @@ workspace = true
 [dependencies]
 anyhow = "1"
 cps-core = { path = "../cps-core" }
+futures-util = "0.3"
 reqwest.workspace = true
 serde.workspace = true
 serde_json.workspace = true

@@ -62,12 +62,17 @@ codex-provider-switch/
 make build
 make check              # fmt + clippy + test
 
-# M1 CLI（切换内核，无 UI）
+# 准备配置
+cp config/profiles.example.yaml ~/.codex-provider-switch/profiles.yaml
+
+# M1 CLI（切换内核）
 cargo run -p cps-launcher -- profiles-validate
 cargo run -p cps-launcher -- switch ollama-cloud glm-5.2
 cargo run -p cps-launcher -- official gpt-5.5
-cargo run -p cps-launcher -- backup list
+
+# M2 Launcher（需先退出 Codex++；会带 --remote-debugging-port=9229 启动 Codex）
 cargo run -p cps-launcher -- doctor
+cargo run -p cps-launcher -- launch
 ```
 
 ## 参考

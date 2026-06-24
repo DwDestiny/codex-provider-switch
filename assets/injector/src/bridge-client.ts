@@ -32,9 +32,11 @@ export async function postSwitch(
   if (!res.ok) throw new Error(`switch ${res.status}`);
 }
 
-export async function postSwitchOfficial(): Promise<void> {
+export async function postSwitchOfficial(modelId = "gpt-5.5"): Promise<void> {
   const res = await fetch(`${BRIDGE_BASE}/v1/switch/official`, {
     method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ model_id: modelId }),
   });
   if (!res.ok) throw new Error(`switch official ${res.status}`);
 }

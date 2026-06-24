@@ -8,7 +8,7 @@ license.workspace = true
 workspace = true
 
 [dependencies]
-anyhow.workspace = true
+anyhow = "1"
 axum.workspace = true
 cps-core = { path = "../cps-core" }
 serde.workspace = true

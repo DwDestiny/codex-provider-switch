@@ -4,7 +4,9 @@
 //! Pos: crates/cps-bridge crate root
 
 mod routes;
+mod server;
 mod state;
 
 pub use routes::router;
+pub use server::serve;
 pub use state::AppState;

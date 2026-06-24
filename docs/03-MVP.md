@@ -50,10 +50,13 @@
 
 ### M2 — Launcher + 注入
 
-- [ ] 探测 Codex App 进程与 CDP 端口
-- [ ] 注入 flyout（单版本锚点）
-- [ ] 点击 → 调用 M1 切换 API
-- [ ] 原生 Model 选择 → official 回调
+- [x] 探测 Codex App 进程与 CDP 端口（默认 `9229`）
+- [x] axum bridge 接通 M1 switcher
+- [x] CDP 注入 `injector.bundle.js`（5s 重试循环）
+- [x] `cps launch` 守护进程
+- [x] `cps doctor` Codex++ 冲突检测
+- [ ] flyout 挂载到原生模型下拉旁（当前为 body 挂载 MVP）
+- [ ] 原生 Model 选择 → official 回调（待 UI 锚定）
 
 ### M3 — 闭环验收
 
