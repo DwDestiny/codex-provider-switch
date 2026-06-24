@@ -9,6 +9,6 @@ pub fn run() -> Result<()> {
     println!("cps doctor");
     println!("bridge port: {}", cps_core::BRIDGE_PORT);
     println!("app data dir: {}", cps_core::app_data_dir().display());
-    println!("status: scaffold ok — run `make governance` before feature work");
+    println!("status: scaffold ok — run `make check` before feature work");
     Ok(())
 }

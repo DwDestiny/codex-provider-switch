@@ -11,7 +11,7 @@ members = [
 version = "0.1.0"
 edition = "2024"
 license = "MIT"
-repository = "https://github.com/example/codex-provider-switch"
+repository = "https://github.com/DwDestiny/codex-provider-switch"
 
 [workspace.dependencies]
 anyhow = "1"

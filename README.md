@@ -2,6 +2,8 @@
 
 轻量级 **Codex Desktop 后端切换器**：保留 ChatGPT 官方登录，在 App 内通过并列 flyout 快速切换任意用户自定义 API 供应商，无需退出 Codex。
 
+**仓库**：https://github.com/DwDestiny/codex-provider-switch
+
 ## 项目状态
 
 | 阶段 | 状态 |
