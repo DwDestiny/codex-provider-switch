@@ -1,0 +1,13 @@
+/target/
+**/*.rs.bk
+.DS_Store
+
+/assets/injector/node_modules/
+/assets/injector/dist/
+
+.idea/
+.vscode/
+*.swp
+
+/secrets/
+profiles.local.yaml

@@ -1,0 +1,41 @@
+# Codex Provider Switch — Profile 配置示例
+# 复制到 ~/.codex-provider-switch/profiles.yaml 后修改
+# 切勿将真实 API Key 提交到 git
+
+version: 1
+
+# official 不需显式定义：用户通过 Codex 原生 Model ▶ 选择 GPT 模型时自动切回
+
+profiles:
+  - kind: api
+    id: ollama-cloud
+    displayName: Ollama Cloud
+    baseUrl: https://ollama.com/v1
+    apiKey: env:OLLAMA_API_KEY
+    protocol: responses
+    models:
+      - id: glm-5.2
+        label: GLM 5.2
+      - id: kimi-k2.7-code
+        label: Kimi K2.7 Code
+
+  - kind: api
+    id: my-relay
+    displayName: 某中转
+    baseUrl: https://api.example.com/v1
+    apiKey: file:secrets/my-relay.key
+    protocol: chatCompletions
+    models:
+      - id: deepseek-chat
+        label: DeepSeek Chat
+      - id: qwen-max
+        label: Qwen Max
+
+# apiKey 引用方式（实现时支持 subset）：
+#   - 明文（不推荐）
+#   - env:VAR_NAME
+#   - file:relative/path
+
+# protocol 枚举：
+#   - responses      → config.toml wire_api = "responses"
+#   - chatCompletions → config.toml wire_api = "chat"

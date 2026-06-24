@@ -1,0 +1,11 @@
+{
+  "name": "@cps/injector",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/injector.ts --bundle --format=iife --outfile=dist/injector.bundle.js --target=es2020"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "typescript": "^5.8.0"
+  }
+}

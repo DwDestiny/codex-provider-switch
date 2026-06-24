@@ -1,0 +1,24 @@
+[package]
+name = "cps-launcher"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[[bin]]
+name = "cps"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+clap.workspace = true
+serde_yaml.workspace = true
+shellexpand.workspace = true
+cps-bridge = { path = "../../crates/cps-bridge" }
+cps-core = { path = "../../crates/cps-core" }
+cps-inject = { path = "../../crates/cps-inject" }
+tokio.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
